@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="icon" href="img/fv.ico" type="image/svg+xml">
+    <!--bootstrap -->
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <!--style -->
+    <link rel="stylesheet" href="css/skeleton.css">
+    <!--icons -->
+    <link rel="stylesheet" href="assets/fonts/icons/style.css">
+    <!--smartwizard -->
+    <link rel="stylesheet" href="assets/smartWizard/smart_wizard_all.min.css">
+    <!--animated -->
+    <link rel="stylesheet" href="css/animated.css">
+    <title>CIRI</title>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light" id="ChangeColor">
+        <a class="navbar-brand" href="#">
+            <div class="logo-ontainer">
+                <img src="img/logo.svg" class="img-fluid" alt="LOGO">
+                <Strong>
+                    حاضنة الابداع
+                    <span>
+                        والابتكار والبحث العلمي
+                    </span>
+                </Strong>
+            </div>
+        </a><!-- navbar-brand -->
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="icon-menu"></span>
+        </button>
+        <!-- navbar-toggler -->
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item active">
+                    <a class="nav-link" href="#"> الرئيسية <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">الحاضنة </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">سياسة الإبداع </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">قطاعات الإبتكار </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">معايير التقييم </a>
+                </li>
+
+
+            </ul>
+            <div class="dropdown">
+                <a class="nav-link btn btn-primary" href="#" id="navbarDropdown" role="button"
+                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    شارك الان
+                </a>
+                <div class="dropdown-menu dropdown-shereBtn" aria-labelledby="navbarDropdown">
+                    <a class="dropdown-item" href="idea.html">
+                        <div class="item-container">
+                            <img src="img/demo/smart-img.svg" alt="img-fluid">
+                            <h2>شارك بفكرة </h2>
+                        </div>
+                    </a>
+                    <a class="dropdown-item" href="scientific.html">
+                        <div class="item-container">
+                            <img src="img/demo/book-img.svg" alt="img-fluid">
+                            <h2>شارك ببحث علمي </h2>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- nav -->
+
+   
+        <div class="container-fluid">
+            <div class="title animated bounceIn">
+                <h2> تقديم فكرة جديدة  </h2>
+                <a href="home.html" class="btn btn-primary rounded-circle min-w-inherit">
+                <i class="icon-previous2 fz-16"></i>    
+                </a>
+            </div><!-- title -->
+
+            <div class="card forms animatable moveUp">
+                <h3>  بيانات مقدم الطلب  </h3>
+                <div class="row">
+                    <div class="form-group col-md-9">
+                        <label>الأسم الرباعي </label>
+                        <input type="text" class="form-control" placeholder="يرجى ادخال الاسم من اربع مقاطع " required>
+                      </div>
+                      <div class="form-group col-md-4">
+                        <label> الجنسية </label>
+                        <input type="password" class="form-control" required>
+                      </div>
+                      <div class="form-group col-md-4">
+                        <label> الرقم الوظيفي  </label>
+                        <input type="password" class="form-control">
+                      </div>
+                      <div class="form-group col-md-4">
+                        <label> المهنة  </label>
+                        <input type="password" class="form-control" required>
+                      </div>
+
+                      <div class="form-group col-md-8">
+                        <div class="d-flex">
+                            <label class="text-secondary m-0"> هل ترغب باضافة شريك ؟  </label>
+                       
+                          <div class="form-check form-check-inline mx-3">
+                            <input class="form-check-input" name="inlineRadioOptions" type="radio" value="option1">
+                            <label class="form-check-label px-1" for="inlineRadio1">لا</label>
+                          </div>
+                          <div class="form-check form-check-inline">
+                            <input class="form-check-input px-3" name="inlineRadioOptions" type="radio" value="option2">
+                            <label class="form-check-label px-1" for="inlineRadio2">نعم</label>
+                          </div>
+                        </div>
+                      </div>
+                
+
+                </div>
+            </div><!-- card -->
+
+
+            <div class="card forms animatable moveUp">
+                <h3>  معلومات عامة عن الفكرة </h3>
+                <div class="row">
+                    <div class="form-group col-md-12">
+                        <label>اسم الفكرة  </label>
+                        <input type="text" class="form-control" placeholder="عنوان عام يصف الفكرة" required>
+                      </div>
+                      <div class="form-group col-md-12">
+                        <label> وصف الفكرة والمحتوى  </label>
+                        <textarea class="form-control" rows="5" required></textarea>
+                      </div>
+                      <div class="form-group col-md-12">
+                        <label> القيمة المضافة  </label>
+                        <textarea class="form-control" rows="5" required></textarea>
+                      </div>
+                      <div class="form-group col-md-12">
+                        <label> تحميل المرفقات   </label>
+                        <div class="upload-container">
+                            <input type="file" class="form-control-file" id="exampleFormControlFile1">
+                            <i class="icon-cloud-upload"></i>
+                          </div>
+                      </div>
+                </div>
+            </div><!-- card -->
+
+
+            <div class="card forms">
+                <h3>  معلومات المحتوى  <span class="text-prime">(خاصة فقط لموظفي كهرماء ) </span> </h3>
+                <div class="row">
+                    <div class="form-group col-md-6">
+                        <label>الأقسام والإدارات التي من المتوقع أن تستفيد من الفكرة  </label>
+                        <textarea class="form-control"rows="5"  placeholder="خاص بموظفي كهرماء فقط"></textarea>
+                      </div>
+
+                      <div class="form-group">
+                        <label class="px-3">ستكون هذه الفكرة مفيدة في تنفيذ الهدف الاستراتيجي (يرجى الاختيار )  </label>
+                        <div class="form-check-container">
+                            <div class="row">
+                                <div class="col-md-3">
+                                    <div class="form-check-item">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox">
+                                            <label class="form-check-label" for="defaultCheck1">
+                                                التميز في خدمة العملاء
+                                            </label>
+                                          </div>
+                                    </div>
+                                </div>
+                            
+                                <div class="col-md-3">
+                                    <div class="form-check-item">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox">
+                                            <label class="form-check-label" for="defaultCheck1">
+                                                توفير خدمات الكهرباء والمياه بجودة عالية
+                                            </label>
+                                          </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="form-check-item">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox">
+                                            <label class="form-check-label" for="defaultCheck1">
+                                                زيادة التوعية الاجتماعية والامتثال للمتطلبات البيئية
+                                            </label>
+                                          </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <div class="form-check-item">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox">
+                                            <label class="form-check-label" for="defaultCheck1">
+                                                تعزيز الأداء المالي
+                                            </label>
+                                          </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <div class="form-check-item">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox">
+                                            <label class="form-check-label" for="defaultCheck1">
+                                                تطوير الحوكمة بالمؤسسة وإدارة المخاطر
+                                            </label>
+                                          </div>
+                                    </div>
+                                </div>
+
+    
+                                <div class="col-md-3">
+                                    <div class="form-check-item">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox">
+                                            <label class="form-check-label" for="defaultCheck1">
+                                                تطوير الحوكمة بالمؤسسة وإدارة المخاطر
+                                            </label>
+                                          </div>
+                                    </div>
+                                </div>
+    
+                                <div class="col-md-3">
+                                    <div class="form-check-item">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox">
+                                            <label class="form-check-label" for="defaultCheck1">
+                                                تحسين العمليات والأنظمة                 
+                                             </label>
+                                          </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="form-check-item">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox">
+                                            <label class="form-check-label" for="defaultCheck1">
+                                                تطوير أداء الأصول
+                                             </label>
+                                          </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <div class="form-check-item">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox">
+                                            <label class="form-check-label" for="defaultCheck1">
+                                                ضمان بيئة عمل آمنة وصحية
+                                             </label>
+                                          </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <div class="form-check-item">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox">
+                                            <label class="form-check-label" for="defaultCheck1">
+                                                السعي نحو استقطاب موظفين أكفاء وتطويرهم، والإبقاء عليهم، ودعم سياسة التقطير.
+
+                                             </label>
+                                          </div>
+                                    </div>
+                                </div>
+                            </div>
+                          
+                        </div>
+                     
+                      </div>
+
+         
+                </div>
+            </div><!-- card -->
+
+            <div class="mb-5">
+                <button type="button" class="btn btn-primary"> قدم فكرة </button>
+                <button type="button" class="btn btn-link"> الغاء </button>
+              </div>
+        </div>
+    
+
+        <a href="#" id="Btn-backTOp"><span></span></a>
+
+
+    <script src="assets/jquery/jquery.min.js"></script>
+    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+    <script src="assets/smartWizard/jquery.smartWizard.min.js"></script>
+    <script src="js/animated.js"></script>
+    <script src="js/main.js"></script>
+    
+</body>
+</html>
